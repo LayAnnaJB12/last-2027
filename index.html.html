@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#18090d">
+<title>My 2027 Rebrand</title>
+<style>
+:root{--bg:#10090a;--wine:#4b1720;--red:#741c2a;--gold:#d8b66f;--cream:#f0e5d9;--ink:#281719}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+button,input,textarea{font:inherit}.shell{max-width:760px;margin:auto;padding:18px 15px 36px}
+.panel{background:#260d12;border:1.5px solid #a77a3d;border-radius:20px;padding:20px;box-shadow:0 12px 36px #0008}
+.top{display:flex;justify-content:space-between;color:var(--gold);font:700 12px Arial,sans-serif;letter-spacing:2px}
+.rule{height:1px;background:#a77a3d;margin:15px 0}
+.center{text-align:center;padding:35px 5px 22px}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:2px;color:var(--gold)}
+h1{font-size:clamp(38px,10vw,66px);line-height:.98;margin:16px 0 7px;color:#f7e9d8;letter-spacing:1px}
+h1 span{display:block;color:var(--gold)}h2{font-size:25px;margin:0 0 12px;color:var(--wine)}h3{margin:0;color:var(--gold);font:700 12px Arial,sans-serif;letter-spacing:1.5px}
+p{line-height:1.5}.sub{color:#d9c6b9;font:14px/1.55 Arial,sans-serif;max-width:480px;margin:14px auto}
+.cheetah{height:65px;border-radius:12px;margin:22px 0;background-color:#b38a52;background-image:radial-gradient(ellipse at 20% 30%,#201416 0 8%,transparent 10%),radial-gradient(ellipse at 65% 65%,#201416 0 10%,transparent 12%),radial-gradient(ellipse at 88% 18%,#201416 0 7%,transparent 9%),radial-gradient(ellipse at 42% 80%,#201416 0 8%,transparent 10%),radial-gradient(ellipse at 12% 85%,#201416 0 5%,transparent 7%);background-size:90px 60px,110px 75px,80px 60px,100px 70px,80px 60px}
+.goldbtn{display:block;width:100%;border:1px solid var(--gold);border-radius:999px;background:linear-gradient(135deg,#9b2638,#50131e);color:#fff;padding:16px 18px;font-weight:bold;letter-spacing:1px;cursor:pointer;box-shadow:0 5px 18px #0006}
+.foot{color:#d7b46c;text-align:center;font:10px Arial,sans-serif;letter-spacing:2px;margin-top:20px}
+.app{display:none}.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}.nav button{background:#211416;color:#e7c77f;border:1px solid #72502c;border-radius:12px;padding:11px 3px;font:12px Arial,sans-serif}.nav button.active{background:#741c2a;color:white}
+.card{background:var(--cream);color:var(--ink);border-radius:15px;padding:18px;margin:12px 0}.card h2{color:#641b28}.card p,.card label{font:14px/1.5 Arial,sans-serif}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#2b171a;border:1px solid #9e793d;border-radius:13px;padding:14px}.tile strong{display:block;margin:8px 0}.tile small{color:#d7c1b8;font:12px Arial,sans-serif}
+.progress{height:9px;border-radius:20px;background:#d7c6b7;overflow:hidden;margin:12px 0 18px}.progress i{display:block;height:100%;background:#741c2a;width:0}
+.check{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #dfd1c5;font:14px Arial,sans-serif}.check input{accent-color:#741c2a;width:18px;height:18px}
+textarea{width:100%;min-height:155px;padding:12px;border:1px solid #bda99a;border-radius:10px;background:#fffaf5;color:#281719;resize:vertical;font:14px Arial,sans-serif}
+.secondary{background:transparent;color:#641b28;border:1px solid #9b7b5a;border-radius:999px;padding:10px 15px;margin-top:12px}
+.back{display:block;margin:16px auto 0;background:none;border:0;color:#d7b46c;text-decoration:underline}
+@media(min-width:600px){.shell{padding-top:32px}.panel{padding:28px}.center{padding:48px 20px 30px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<section id="welcome" class="panel">
+  <div class="top"><span>EST. 2027</span><span>🐆 ✦</span></div><div class="rule"></div>
+  <div class="center">
+    <div class="eyebrow">✧ A NEW CHAPTER BEGINS ✧</div>
+    <h1>THE 2027<span>REBRAND</span></h1>
+    <div class="cheetah" aria-label="Gold and black cheetah print accent"></div>
+    <h2 style="color:#fff;font-size:27px">Becoming Her.</h2>
+    <p class="sub">A year of faith, discipline, growth, purpose, and becoming the person I was meant to be.</p>
+    <div class="rule"></div><h3 style="font-size:15px">THIS IS MY ERA.</h3>
+    <p class="sub" style="font-size:11px;letter-spacing:1px">MY LIFE. MY GROWTH. MY MASTERPLAN.</p>
+    <button class="goldbtn" id="enter">✦ ENTER MY 2027 ERA ✦</button>
+  </div>
+  <div class="rule"></div><div class="foot">BLACK • BURGUNDY • GOLD • CHEETAH</div>
+</section>
+<section id="app" class="app">
+  <div class="top"><span>MY 2027 MASTERPLAN</span><span>🐆</span></div>
+  <div class="nav">
+    <button class="active" data-tab="home">Home</button><button data-tab="goals">Goals</button><button data-tab="habits">Habits</button><button data-tab="journal">Journal</button>
+  </div>
+  <div id="content"></div>
+  <button class="back" id="welcomeBack">← Back to welcome page</button>
+  <div class="foot">BLACK • BURGUNDY • GOLD • CHEETAH</div>
+</section>
+</main>
+<script>
+const goalLabels=["Grow closer to God","Become more disciplined","Focus on school","Build confidence","Manage my time","Volunteer and serve","Learn financial responsibility","Protect my peace"];
+const habitLabels=["Prayer and Bible time","Make my bed","Stay organized","Read something productive","Reflect on my day"];
+let state={goals:Array(8).fill(false),habits:Array(5).fill(false),journal:""};
+try{state={...state,...JSON.parse(localStorage.getItem("rebrand2027")||"{}")}}catch(e){}
+function save(){localStorage.setItem("rebrand2027",JSON.stringify(state))}
+function checkList(items,values,kind){return items.map((x,i)=>`<label class="check"><input type="checkbox" data-kind="${kind}" data-index="${i}" ${values[i]?"checked":""}>${x}</label>`).join("")}
+function render(tab="home"){
+ document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));
+ const c=document.getElementById("content");
+ if(tab==="home") c.innerHTML=`<div class="card" style="background:#4b1720;color:#fff"><h3>WELCOME TO YOUR NEW CHAPTER</h3><h2 style="color:#fff;font-size:30px;margin-top:12px">2027 is personal. ♡</h2><p>A year of choosing growth, putting God first, and following through on your goals.</p></div><div class="grid"><div class="tile"><h3>FAITH</h3><strong>God first.</strong><small>Grow spiritually.</small></div><div class="tile"><h3>SCHOOL</h3><strong>Stay focused.</strong><small>Invest in my future.</small></div><div class="tile"><h3>GROWTH</h3><strong>Be intentional.</strong><small>Build good habits.</small></div><div class="tile"><h3>LIFESTYLE</h3><strong>Protect my peace.</strong><small>Make time for myself.</small></div></div><div class="card"><h2>My affirmation</h2><h2 style="color:#281719">I am growing into who I prayed to become.</h2></div>`;
+ if(tab==="goals") c.innerHTML=`<div class="card"><h2>My 2027 goals</h2><strong id="goalCount"></strong><div class="progress"><i id="goalBar"></i></div>${checkList(goalLabels,state.goals,"goals")}</div>`;
+ if(tab==="habits") c.innerHTML=`<div class="card"><h2>Daily reset</h2><p>A simple daily checklist. No perfection required.</p>${checkList(habitLabels,state.habits,"habits")}<button class="secondary" id="reset">Reset checklist</button></div>`;
+ if(tab==="journal") c.innerHTML=`<div class="card"><h2>Dear diary...</h2><p>Write your thoughts, prayers, lessons, and goals.</p><textarea id="journal" placeholder="Today I am grateful for...">${escapeHtml(state.journal)}</textarea><button class="secondary" id="copy">Copy journal entry</button><span id="copied" style="font:12px Arial,sans-serif;margin-left:8px"></span></div>`;
+ c.querySelectorAll('input[type="checkbox"]').forEach(el=>el.addEventListener("change",()=>{state[el.dataset.kind][+el.dataset.index]=el.checked;save();if(tab==="goals"){let n=state.goals.filter(Boolean).length;document.getElementById("goalCount").textContent=n+"/8 complete";document.getElementById("goalBar").style.width=(n/8*100)+"%";}}));
+ if(tab==="goals"){let n=state.goals.filter(Boolean).length;document.getElementById("goalCount").textContent=n+"/8 complete";document.getElementById("goalBar").style.width=(n/8*100)+"%";}
+ if(tab==="habits")document.getElementById("reset").onclick=()=>{state.habits=Array(5).fill(false);save();render("habits")};
+ if(tab==="journal"){document.getElementById("journal").oninput=e=>{state.journal=e.target.value;save()};document.getElementById("copy").onclick=async()=>{try{await navigator.clipboard.writeText(state.journal);document.getElementById("copied").textContent="Copied!"}catch(e){document.getElementById("copied").textContent="Select and copy your text."}}}
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+document.getElementById("enter").onclick=()=>{document.getElementById("welcome").style.display="none";document.getElementById("app").style.display="block";render()};
+document.getElementById("welcomeBack").onclick=()=>{document.getElementById("app").style.display="none";document.getElementById("welcome").style.display="block"};
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>render(b.dataset.tab));
+</script>
+</body></html>
